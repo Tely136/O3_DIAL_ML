@@ -50,3 +50,5 @@ Results*
 
 # MAT files
 *.mat
+
+profiles/*
